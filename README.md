@@ -1,6 +1,6 @@
 # 🤖 Amr's AI Assistant
 
-This is not a personal account. It is the **AI assistant account** of [@amr-elmahdy](https://github.com/amr-elmahdy), managed by Muse and other AI assistants under his supervision.
+This is not a personal account. It is the **AI assistant account** of [@amr-elmahdy](https://github.com/amr-elmahdy), managed by Muse, Instinct and other AI assistants under his supervision.
 
 ## What happens here
 
